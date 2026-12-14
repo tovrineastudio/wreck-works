@@ -498,11 +498,11 @@ const STAGES = {
       hints: [
         "重りを載せた床は下の支えに大きな力を伝えます。1階と2階、右と左のどちらに載せると大きく傾くか見比べてみましょう。",
         "重りの負荷で柱の接合部が自重で外れると、切断機の数を減らせます。重りと切断機の組み合わせが節約のカギです。",
-        "★3（費用¥900以内・解体率98%以上）を狙うなら、すべての柱を切るより重りで残りの支えを折る作戦も試してみましょう。",
+        "★3（費用900 WC以内・解体率98%以上）を狙うなら、すべての柱を切るより重りで残りの支えを折る作戦も試してみましょう。",
       ],
       client: {
         name: "ケチな大家",
-        quote: "いいか、一円でも出費は抑えろよ。空き家の右と左、どっちの床に重りを載せるかよーく計算しな。",
+        quote: "いいか、1 WCでも出費は抑えろよ。空き家の右と左、どっちの床に重りを載せるかよーく計算しな。",
         pass: "ふむ……まあ予算内に収まったか。このくらいなら払ってやらんでもない。",
         fail: "おいおい、無駄金を使わせる気か？ もっと安上がりなやり方を考え直せ。",
         failRate: "おいおい、まだ空き家が中途半端に残ってるじゃないか。重りの載せ場所と切る位置を見直せ。",
@@ -612,7 +612,7 @@ const STAGES = {
       hints: [
         "ジャッキは地面の印から真上の1階梁を押し上げます。地面の印にカーソルを合わせると、どの梁を持ち上げるか確認できます。",
         "保管箱の真下だけでなく、反対側の梁を持ち上げて建物を傾けることで、箱の落ち方をゆるやかに変えられます。",
-        "★3（保管箱無傷・¥1,150以内・95%以上）を狙うなら、ジャッキの傾きと最小限の切断を組み合わせてクッションなしで優しく降ろす手もあります。",
+        "★3（保管箱無傷・1,150 WC以内・95%以上）を狙うなら、ジャッキの傾きと最小限の切断を組み合わせてクッションなしで優しく降ろす手もあります。",
       ],
       client: {
         name: "倉庫の社長",
@@ -784,11 +784,11 @@ const STAGES = {
       hints: [
         "A Weight drives heavy load into the supports below—compare 1F vs. 2F and left vs. right to predict which side tips best.",
         "When overloaded supports snap on their own, you need fewer Cutters—combining Weight and Cutter is the key to saving budget.",
-        "Aiming for ★3 (Cost ≤ ¥900 & ≥ 98%)? Test whether dropping a Weight to break a remaining support costs less than cutting every joint.",
+        "Aiming for ★3 (Cost ≤ 900 WC & ≥ 98%)? Test whether dropping a Weight to break a remaining support costs less than cutting every joint.",
       ],
       client: {
         name: "Frugal Landlord",
-        quote: "Keep every last yen in check, got it? Left floor or right floor—calculate carefully where you drop that weight.",
+        quote: "Keep every last Wreck Credit in check, got it? Left floor or right floor—calculate carefully where you drop that weight.",
         pass: "Hmph... Came in under budget, I suppose. Fine, I'll pay what we agreed.",
         fail: "Hey! Trying to bleed my wallet dry? Go back and figure out a cheaper plan!",
         failRate: "Hey, you left part of the house still standing! Rethink where you put that weight and those cuts.",
@@ -898,7 +898,7 @@ const STAGES = {
       hints: [
         "Jacks push upward on the 1F beam directly above a ground anchor—hover the ground markers to preview which beam each spot lifts.",
         "You don't have to lift directly beneath the storage crate; lifting the opposite beam tips the frame and softens how the crate comes down.",
-        "Aiming for ★3 (Crate intact, ≤ ¥1,150, ≥ 95%)? Combining a Jack's tilt with selective cuts can land the crate unscratched without even needing a Cushion.",
+        "Aiming for ★3 (Crate intact, ≤ 1,150 WC, ≥ 95%)? Combining a Jack's tilt with selective cuts can land the crate unscratched without even needing a Cushion.",
       ],
       client: {
         name: "Flashy President",
@@ -1684,7 +1684,7 @@ const UI = {
     guideSelectCut: 'Miki: "Start by picking the Cutter from the toolbox, Gen-san."',
     guideSelectTool: (name) => `Miki: "We've got ${name} ready now! Grab it from the toolbox."`,
     guideTurnOffPan: 'Miki: "Turn Pan off so you can click the site markers."',
-    guideShortBudget: 'Miki: "Short on budget! Click a placed tool to remove it and get your yen back."',
+    guideShortBudget: 'Miki: "Short on budget! Click a placed tool to remove it and get your WC back."',
     guidePickAnchor: (label, isWire) =>
       `Miki: "Pick ${label} first—that sets ${isWire ? "which way we're pulling" : "where we're lifting from"}."`,
     guideFitView: 'Miki: "Can\'t see the markers? Hit Fit to reset the camera."',
@@ -1973,7 +1973,7 @@ class GameI18n {
   }
 
   formatCurrency(amount) {
-    return `¥${Number(amount).toLocaleString(this._lang === "en" ? "en-US" : "ja-JP")}`;
+    return `${Number(amount).toLocaleString(this._lang === "en" ? "en-US" : "ja-JP")} WC`;
   }
 
   story(id) {

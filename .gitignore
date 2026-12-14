@@ -1,0 +1,5 @@
+# Local promotional video capture scripts & recordings (excluded from public repo)
+/capture/
+*.mp4
+*.mov
+*.webm
