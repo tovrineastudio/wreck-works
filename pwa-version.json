@@ -1,10 +1,10 @@
 {
   "appId": "wreck-works",
-  "version": "1.0.0-6f63f1c64b",
-  "cacheName": "wreck-works-pwa-cache-v1.0.0-6f63f1c64b",
+  "version": "1.0.0-0e9b8eff11",
+  "cacheName": "wreck-works-pwa-cache-v1.0.0-0e9b8eff11",
   "coreCount": 21,
   "mediaCount": 39,
-  "totalBytes": 6829367,
+  "totalBytes": 6829600,
   "coreAssets": [
     "./",
     "./index.html",

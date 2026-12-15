@@ -14,7 +14,7 @@
 
 // === AUTO-GENERATED PWA CONFIG START ===
 const APP_ID = "wreck-works";
-const APP_VERSION = "1.0.0-6f63f1c64b";
+const APP_VERSION = "1.0.0-0e9b8eff11";
 const CACHE_PREFIX = "wreck-works-pwa-cache-";
 const CORE_ASSETS = [
   "./",
