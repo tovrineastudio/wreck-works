@@ -14,7 +14,7 @@
 
 // === AUTO-GENERATED PWA CONFIG START ===
 const APP_ID = "wreck-works";
-const APP_VERSION = "1.0.0-0e9b8eff11";
+const APP_VERSION = "1.0.0-fa974f39ed";
 const CACHE_PREFIX = "wreck-works-pwa-cache-";
 const CORE_ASSETS = [
   "./",
@@ -22,7 +22,9 @@ const CORE_ASSETS = [
   "./manifest.webmanifest",
   "./assets/audio-engine.js",
   "./assets/audio-ui.css",
+  "./assets/favicon-16.png",
   "./assets/favicon-32.png",
+  "./assets/favicon.ico",
   "./assets/i18n.js",
   "./assets/icon-180.png",
   "./assets/icon-192.png",
